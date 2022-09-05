@@ -4,7 +4,7 @@
 Get a list of all the available shifts for a day, optionally a staff_id can be mentioned for faster responses.
 
 ### API Call
-`get_staff_availablility`
+`get_staff_availability`
 
 ### Parameters
 #### `staff_id` ( Optional )
