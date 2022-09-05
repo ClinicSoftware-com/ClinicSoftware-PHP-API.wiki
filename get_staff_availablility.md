@@ -25,8 +25,8 @@ The date of the search, this must be of type string with the date format of Y-m-
 ```json
 {
     "status": "ok",
-    "data": {
-        "15": {
+    "data": [
+        {
             "shift_date": "2025-06-26",
             "salon": "1",
             "user_id": "15",
@@ -49,6 +49,6 @@ The date of the search, this must be of type string with the date format of Y-m-
                 }
             ]
         }
-    }
+    ]
 }
 ```
