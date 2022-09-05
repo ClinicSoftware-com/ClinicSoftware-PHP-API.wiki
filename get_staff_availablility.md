@@ -43,7 +43,7 @@ The date of the search, this must be of type string with the date format of Y-m-
                     "client_id": "20695",
                     "status": "booked",
                     "notes": null,
-                    "date": "0000-00-00",
+                    "date": "2025-06-26",
                     "time": "19:30:00",
                     "date_added": "2021-11-02 17:30:07"
                 }
