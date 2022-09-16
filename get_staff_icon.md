@@ -3,6 +3,9 @@
 ### Description
 Fetch the staff's profile icon, this will return either a byte stream of the image to save locally, or a base64 equivalent, depending on the provided parameters
 
+### Notes
+If you are looking to display the staff images in a listing, we highly suggest sending out asynchronous requests for each staff member to cache locally, usually images are bellow 200kb, but it really depends on the admin.
+
 ### API Call
 `get_staff_icon`
 
